@@ -1,0 +1,33 @@
+{
+  "components": [
+    {
+      "label": "Do you want to approve the application ?",
+      "values": [
+        {
+          "label": "Yes",
+          "value": "Yes"
+        },
+        {
+          "label": "No",
+          "value": "No"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_08l72h2",
+        "columns": null
+      },
+      "id": "Field_03y9bzm",
+      "key": "approval"
+    }
+  ],
+  "type": "default",
+  "id": "approvalForm",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.7.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.37.0"
+  },
+  "schemaVersion": 18
+}

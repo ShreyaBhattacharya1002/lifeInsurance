@@ -1,0 +1,193 @@
+{
+  "components": [
+    {
+      "text": "Health & Medical Information",
+      "type": "text",
+      "layout": {
+        "row": "Row_19u6dk7",
+        "columns": null
+      },
+      "id": "Field_13g7hle"
+    },
+    {
+      "label": "Existing medical conditions( any illnesses like diabetes, hypertension, asthma, etc.)",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_036j76p",
+        "columns": null
+      },
+      "id": "Field_195a1zr",
+      "key": "medicalCondition"
+    },
+    {
+      "label": "Height",
+      "type": "number",
+      "layout": {
+        "row": "Row_07jzs60",
+        "columns": null
+      },
+      "id": "Field_0xx7gk4",
+      "key": "height"
+    },
+    {
+      "label": " Weight",
+      "type": "number",
+      "layout": {
+        "row": "Row_07jzs60",
+        "columns": null
+      },
+      "id": "Field_15ogjyt",
+      "key": "weight"
+    },
+    {
+      "text": "Occupation & Income Details",
+      "type": "text",
+      "layout": {
+        "row": "Row_1rw3w74",
+        "columns": null
+      },
+      "id": "Field_1qc358k"
+    },
+    {
+      "label": "Employment status",
+      "values": [
+        {
+          "label": "Salaried",
+          "value": "Salaried"
+        },
+        {
+          "label": "Self-Employed",
+          "value": "Self-Employed"
+        },
+        {
+          "label": "Value 3",
+          "value": "value3"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_0d7k6hl",
+        "columns": null
+      },
+      "id": "Field_1yst5ya",
+      "key": "employmentStatus"
+    },
+    {
+      "label": "Annual income",
+      "type": "number",
+      "layout": {
+        "row": "Row_0d7k6hl",
+        "columns": null
+      },
+      "id": "Field_1h7jqif",
+      "key": "annualIncome"
+    },
+    {
+      "text": "Policy Preferences",
+      "type": "text",
+      "layout": {
+        "row": "Row_1m9pacv",
+        "columns": null
+      },
+      "id": "Field_01tt6i5"
+    },
+    {
+      "label": "Type of life insurance",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_07iidjt",
+        "columns": null
+      },
+      "id": "Field_17050nj",
+      "key": "insuranceType"
+    },
+    {
+      "label": "Desired coverage amount",
+      "type": "number",
+      "layout": {
+        "row": "Row_0006xhm",
+        "columns": null
+      },
+      "id": "Field_0kjfqcq",
+      "key": "desiredCoverageAmount"
+    },
+    {
+      "label": "Policy term (in years)",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0006xhm",
+        "columns": null
+      },
+      "id": "Field_0nhl7s5",
+      "key": "policyTerm"
+    },
+    {
+      "text": "Nominee Information",
+      "type": "text",
+      "layout": {
+        "row": "Row_0yabqih",
+        "columns": null
+      },
+      "id": "Field_1obodh7"
+    },
+    {
+      "label": "Nominee name",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_13buxak",
+        "columns": null
+      },
+      "id": "Field_0sif6lv",
+      "key": "nomineeName"
+    },
+    {
+      "label": "Relationship to applicant",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_13buxak",
+        "columns": null
+      },
+      "id": "Field_0lwi4ev",
+      "key": "relationshipToApplicant"
+    },
+    {
+      "label": "Nominee age",
+      "type": "number",
+      "layout": {
+        "row": "Row_1tbl95y",
+        "columns": null
+      },
+      "id": "Field_170h6io",
+      "key": "nomineeAge"
+    },
+    {
+      "label": "Nominee Mobile Number",
+      "type": "number",
+      "layout": {
+        "row": "Row_1tbl95y",
+        "columns": null
+      },
+      "id": "Field_06am2vq",
+      "key": "nomineeMobileNumber"
+    },
+    {
+      "label": "Nominee email",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1kspnk4",
+        "columns": null
+      },
+      "id": "Field_0vbmef4",
+      "key": "nomineeEmail"
+    }
+  ],
+  "type": "default",
+  "id": "InsuranceAndLifestyleDetails",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.7.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.37.0"
+  },
+  "schemaVersion": 18
+}

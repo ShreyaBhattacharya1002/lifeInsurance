@@ -1,0 +1,41 @@
+{
+  "components": [
+    {
+      "label": "Applicant chooses a payment method",
+      "values": [
+        {
+          "label": "Credit/Debit Card",
+          "value": "Credit/Debit Card"
+        },
+        {
+          "label": "Net Banking",
+          "value": "Net Banking"
+        },
+        {
+          "label": "UPI",
+          "value": "UPI"
+        },
+        {
+          "label": "ECS (Electronic Clearing Service)",
+          "value": "ECS (Electronic Clearing Service)"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_1m3i83q",
+        "columns": null
+      },
+      "id": "Field_1dn1mcx",
+      "key": "select_45u2pt3"
+    }
+  ],
+  "type": "default",
+  "id": "ChoosePaymentMethod",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.7.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.37.0"
+  },
+  "schemaVersion": 18
+}

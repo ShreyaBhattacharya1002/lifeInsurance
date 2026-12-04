@@ -1,0 +1,143 @@
+{
+  "components": [
+    {
+      "text": "Personal Details",
+      "type": "text",
+      "layout": {
+        "row": "Row_0g8zws1",
+        "columns": null
+      },
+      "id": "Field_053kjrc"
+    },
+    {
+      "label": "Name",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0i2qbcn",
+        "columns": null
+      },
+      "id": "Field_0qwo0bt",
+      "key": "name"
+    },
+    {
+      "label": "Age",
+      "type": "number",
+      "layout": {
+        "row": "Row_0i2qbcn",
+        "columns": null
+      },
+      "id": "Field_1tfgbzl",
+      "key": "Age"
+    },
+    {
+      "label": "Gender",
+      "values": [
+        {
+          "label": "Male",
+          "value": "Male"
+        },
+        {
+          "label": "Female",
+          "value": "Female"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_0alf75q",
+        "columns": null
+      },
+      "id": "Field_03vncce",
+      "key": "gender"
+    },
+    {
+      "subtype": "date",
+      "dateLabel": "Date of Birth",
+      "type": "datetime",
+      "layout": {
+        "row": "Row_0alf75q",
+        "columns": null
+      },
+      "id": "Field_0ilu8ce",
+      "key": "dob"
+    },
+    {
+      "label": "Mobile No",
+      "type": "number",
+      "layout": {
+        "row": "Row_0q6270o",
+        "columns": null
+      },
+      "id": "Field_18gwwag",
+      "key": "phoneNumber"
+    },
+    {
+      "label": "Email",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0q6270o",
+        "columns": null
+      },
+      "id": "Field_0roh0cv",
+      "key": "email"
+    },
+    {
+      "label": "Marital Status",
+      "values": [
+        {
+          "label": "Single",
+          "value": "Single"
+        },
+        {
+          "label": "Married",
+          "value": "Married"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_0knq7fc",
+        "columns": null
+      },
+      "id": "Field_0gxm398",
+      "key": "maritalStatus"
+    },
+    {
+      "label": "Guardian Name",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0knq7fc",
+        "columns": null
+      },
+      "id": "Field_1dgvxnq",
+      "key": "gurdianName"
+    },
+    {
+      "label": "Nationality",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_1udmp4i",
+        "columns": null
+      },
+      "id": "Field_0itgy2k",
+      "key": "nationality"
+    },
+    {
+      "label": "Address",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_1udmp4i",
+        "columns": null
+      },
+      "id": "Field_1ylef0m",
+      "key": "address"
+    }
+  ],
+  "type": "default",
+  "id": "applyForPolicy",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.7.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.37.0"
+  },
+  "schemaVersion": 18
+}

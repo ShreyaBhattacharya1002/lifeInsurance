@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="https://www.omg.org/spec/DMN/20191111/MODEL/" xmlns:dmndi="https://www.omg.org/spec/DMN/20191111/DMNDI/" xmlns:dc="http://www.omg.org/spec/DMN/20180521/DC/" xmlns:modeler="http://camunda.org/schema/modeler/1.0" id="policyPreferenceTable" name="DRD" namespace="http://camunda.org/schema/1.0/dmn" exporter="Camunda Modeler" exporterVersion="5.37.0" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.7.0">
+  <decision id="Decision_1q4tl9r" name="Decision 1">
+    <decisionTable id="DecisionTable_115eyns">
+      <input id="Input_1" label="Type of life insurance">
+        <inputExpression id="InputExpression_1" typeRef="string">
+          <text>insuranceType</text>
+        </inputExpression>
+      </input>
+      <input id="InputClause_0vhewqc" label="Desired coverage amount">
+        <inputExpression id="LiteralExpression_1agu0un" typeRef="number">
+          <text>coverageAmount</text>
+        </inputExpression>
+      </input>
+      <input id="InputClause_0rs46cf" label="Policy term (in years)">
+        <inputExpression id="LiteralExpression_0q60g0n" typeRef="number">
+          <text>policyTerm</text>
+        </inputExpression>
+      </input>
+      <output id="Output_1" label="Valid or not " name="isValid" typeRef="boolean" />
+      <output id="OutputClause_1k0wvbm" label="Reason" name="reason" typeRef="string" />
+      <rule id="DecisionRule_0h8bxbi">
+        <inputEntry id="UnaryTests_19nn4xu">
+          <text>"Term"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0z5ckz0">
+          <text>&lt; 50000</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0m5cexi">
+          <text>[8..11]</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_09xz7jb">
+          <text>true</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_07bvz7a">
+          <text></text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0ezsswk">
+        <inputEntry id="UnaryTests_0sk75qg">
+          <text>"Term"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_18dwet0">
+          <text>[50000..100000]</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0bwfb6a">
+          <text>[11..20]</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_028sr54">
+          <text>true</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0htehx8">
+          <text></text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0uw5apw">
+        <inputEntry id="UnaryTests_0iaoft8">
+          <text>"Term"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_14afouz">
+          <text>[100000..400000]</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1mn20o9">
+          <text>[20..30]</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0wy81fn">
+          <text>true</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1gm1ha3">
+          <text></text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0qu9vaa">
+        <inputEntry id="UnaryTests_0m85koh">
+          <text>"Whole"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1aujyo8">
+          <text>&lt; 50000</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1g7yzn6">
+          <text></text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_12sq7n6">
+          <text>true</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1a2cuxv">
+          <text></text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0mnifj7">
+        <inputEntry id="UnaryTests_0m8ybby">
+          <text>"Whole"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1qmyt4a">
+          <text>[50000..100000]</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1ohs0d4">
+          <text></text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1t893xk">
+          <text>true</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_13l14ha">
+          <text></text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1bs029p">
+        <inputEntry id="UnaryTests_1huc4x2">
+          <text>"Whole"</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1safixm">
+          <text>[100000..400000]</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1lxiwfv">
+          <text></text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_1kwj7f7">
+          <text>true</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_02oeohv">
+          <text></text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1cw4r2t">
+        <inputEntry id="UnaryTests_1a50ske">
+          <text></text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0qdan2r">
+          <text></text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_0s0d4ku">
+          <text>&lt; 8</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_12cw51l">
+          <text>false</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_0u98iuh">
+          <text>"Not applicable for policy term less than 8"</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_076aw2p">
+        <inputEntry id="UnaryTests_0gst4wr">
+          <text></text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_18mkdod">
+          <text></text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_02bvlsa">
+          <text>&gt; 30</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0hshung">
+          <text>false</text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1nepgm4">
+          <text>"Not applicable for policy term above 30"</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_1rwduyo">
+        <inputEntry id="UnaryTests_14dsrak">
+          <text></text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1pugtoy">
+          <text>&gt; 400000</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1ds9dvd">
+          <text></text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0vqbmv1">
+          <text></text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_1ihx9li">
+          <text>"There is no policy above your given amount"</text>
+        </outputEntry>
+      </rule>
+      <rule id="DecisionRule_0uqnq69">
+        <inputEntry id="UnaryTests_1u9zx8a">
+          <text></text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1g74yeu">
+          <text></text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_1yxzk3j">
+          <text></text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_0nxlafm">
+          <text></text>
+        </outputEntry>
+        <outputEntry id="LiteralExpression_08hib5y">
+          <text></text>
+        </outputEntry>
+      </rule>
+    </decisionTable>
+  </decision>
+  <dmndi:DMNDI>
+    <dmndi:DMNDiagram>
+      <dmndi:DMNShape dmnElementRef="Decision_1q4tl9r">
+        <dc:Bounds height="80" width="180" x="160" y="100" />
+      </dmndi:DMNShape>
+    </dmndi:DMNDiagram>
+  </dmndi:DMNDI>
+</definitions>

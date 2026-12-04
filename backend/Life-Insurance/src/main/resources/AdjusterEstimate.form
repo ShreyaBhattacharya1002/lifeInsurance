@@ -1,0 +1,140 @@
+{
+  "components": [
+    {
+      "text": "Enter Required details",
+      "type": "text",
+      "layout": {
+        "row": "Row_0g8zws1",
+        "columns": null
+      },
+      "id": "Field_053kjrc"
+    },
+    {
+      "label": "Enter Claim Id",
+      "type": "number",
+      "layout": {
+        "row": "Row_1sg6qdg",
+        "columns": null
+      },
+      "id": "Field_1hpe6l5",
+      "key": "claimId",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Enter Policy Number",
+      "type": "number",
+      "layout": {
+        "row": "Row_1sg6qdg",
+        "columns": null
+      },
+      "id": "Field_14las3j",
+      "key": "policyNumber",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Placeholder Name",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0tlbarg",
+        "columns": null
+      },
+      "id": "Field_0sjas73",
+      "key": "policyHolderName",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Nominee Name(If applicable)",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0tlbarg",
+        "columns": null
+      },
+      "id": "Field_0anxtto",
+      "key": "textfield_mxbeha"
+    },
+    {
+      "label": "Claim Type",
+      "values": [
+        {
+          "label": "Death",
+          "value": "Death"
+        },
+        {
+          "label": "Maturity",
+          "value": "Maturity"
+        },
+        {
+          "label": "Critical Illness",
+          "value": "Critical Illness"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_08jqtk1",
+        "columns": null
+      },
+      "id": "Field_0pd0wgk",
+      "key": "claimType",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "subtype": "date",
+      "dateLabel": "Policy Start Date",
+      "type": "datetime",
+      "layout": {
+        "row": "Row_1kbunoq",
+        "columns": null
+      },
+      "id": "Field_0kyl3ln",
+      "key": "startDate"
+    },
+    {
+      "subtype": "date",
+      "dateLabel": "Policy End Date",
+      "type": "datetime",
+      "layout": {
+        "row": "Row_1kbunoq",
+        "columns": null
+      },
+      "id": "Field_1sxofj1",
+      "key": "endDate"
+    },
+    {
+      "label": "Policy Status",
+      "values": [
+        {
+          "label": "Active",
+          "value": "Active"
+        },
+        {
+          "label": "Expired",
+          "value": "Expired"
+        }
+      ],
+      "type": "radio",
+      "layout": {
+        "row": "Row_0i4crpi",
+        "columns": null
+      },
+      "id": "Field_0ty6jxe",
+      "key": "policyStatus"
+    }
+  ],
+  "type": "default",
+  "id": "adjusterEstimate",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.7.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.37.0"
+  },
+  "schemaVersion": 18
+}

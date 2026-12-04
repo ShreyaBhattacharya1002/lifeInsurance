@@ -1,0 +1,33 @@
+{
+  "components": [
+    {
+      "label": "Do you want to resubmit or exit from this page ?",
+      "values": [
+        {
+          "label": "Resubmit",
+          "value": "Resubmit"
+        },
+        {
+          "label": "Exit",
+          "value": "Exit"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_0ggpk42",
+        "columns": null
+      },
+      "id": "Field_1eodq6w",
+      "key": "customerChoice"
+    }
+  ],
+  "type": "default",
+  "id": "askForCustomerChoice",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.7.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.37.0"
+  },
+  "schemaVersion": 18
+}
